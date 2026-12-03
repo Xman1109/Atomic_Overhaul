@@ -1,11 +1,11 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend({ {
         type = "recipe",
         name = "heating-oil-recipe",
         icon = graphics .. "heating-oil.png",
         icon_size = 64,
         icon_mipmaps = 4,
-        category = "oil-processing",
+        categories = { "oil-processing" },
         group = "intermediate-products",
         subgroup = "fluid-recipes",
         order = "z",
@@ -19,3 +19,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
         }
     } })
 end
+

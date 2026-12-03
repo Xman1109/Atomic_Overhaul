@@ -2,10 +2,27 @@ if settings.startup["heat-algo-mode"] == "off" then
     return
 end
 
+local function categoryInCategories(categories, categoryToFind)
+    if not categories then
+        return false
+    end
+    -- Behandle beide Fälle: String (alte Syntax) oder Array (neue Syntax)
+    if type(categories) == "string" then
+        return categories == categoryToFind
+    end
+    -- categories ist ein Array
+    for _, category in pairs(categories) do
+        if category == categoryToFind then
+            return true
+        end
+    end
+    return false
+end
+
 local function deriveNewHeatRecipe(recipe)
     local newRecipe = table.deepcopy(recipe)
     newRecipe.name = recipe.name .. "-heat"
-    newRecipe.category = "heat-furnace"
+    newRecipe.categories = { "heat-furnace" }
     for _, tech in pairs(data.raw["technology"]) do
         if tech.effects then
             for _, effect in pairs(tech.effects) do
@@ -128,12 +145,17 @@ if ao_debug then
 end
 
 for _, recipename in pairs(testrecipes) do
-    if data.raw.recipe[recipename] and data.raw.recipe[recipename].category and data.raw.recipe[recipename].category ~= "crafting" then
-        cc = data.raw.recipe[recipename].category
-        if ao_debug then
-            log("Found category " .. cc)
+    local recipe = data.raw.recipe[recipename]
+    if recipe then
+        -- Prüfe ob category (alte Syntax) oder categories (neue Syntax) vorhanden ist
+        local recipeCategory = recipe.category or (recipe.categories and recipe.categories[1])
+        if recipeCategory and recipeCategory ~= "crafting" then
+            cc = recipeCategory
+            if ao_debug then
+                log("Found category " .. cc)
+            end
+            break
         end
-        break
     end
 end
 
@@ -162,7 +184,7 @@ end
 
 
 for _, recipe in pairs(data.raw["recipe"]) do
-    if recipe.category == cc and
+    if (recipe.categories and categoryInCategories(recipe.categories, cc)) and
             recipeProductMatchesSearchterms(recipe, searchterms) and (
                 (settings.startup["heat-algo-mode"].value == "basic") or
                 (settings.startup["heat-algo-mode"].value == "advanced" and recipeHasMinableIngredient(recipe))

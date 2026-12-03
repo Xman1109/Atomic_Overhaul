@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
 {
       {
         type = "module",
@@ -7,7 +7,7 @@ data:extend(
         icon_size = 128,
         icon_mipmaps = 4,
         subgroup = "module",
-        category = "thorium-module",
+        categories = { "thorium-module" },
         tier = 8,
         order = "d[thorium-module-7]-d[thorium-module-8]",
         stack_size = 50,
@@ -22,3 +22,4 @@ data:extend(
         limitation_message_key = "thorium-module-usable-only-on-intermediates"
       },
 })
+

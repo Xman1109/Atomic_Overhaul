@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
         type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
         icon = data.raw["item"]["advanced-thorium-fuel-cell"].icon,
         icon_size = 64, icon_mipmaps = 4,
         icons = data.raw["item"]["advanced-thorium-fuel-cell"].icons,
-        category = "space-radiation",
+        categories = { "space-radiation" },
         crafting_machine_tint = cmt.thorium,
         energy_required = 50,
         enabled = false,

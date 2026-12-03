@@ -1,4 +1,4 @@
-data:extend({
+﻿data:extend({
     {
         type = "recipe",
         name = "xenon-recipe",
@@ -7,7 +7,7 @@ data:extend({
         icon_mipmaps = 4,
         subgroup = "cold-fusion",
         order = "b",
-        category = "chemistry",
+        categories = { "chemistry" },
         enabled = false,
         energy_required = 30,
         ingredients = {
@@ -22,3 +22,4 @@ data:extend({
         }
     }
 })
+

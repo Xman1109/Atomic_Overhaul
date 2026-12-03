@@ -1,11 +1,11 @@
-data:extend(
+﻿data:extend(
     {
         {
         type = "recipe",
         name = "holmium-166-recipe",
         icon = se_addon_graphics .. "holmium-166.png",
         icon_size = 64, icon_mipmaps = 4,
-        category = "space-radiation",
+        categories = { "space-radiation" },
         crafting_machine_tint = cmt.holmium,
         energy_required = 60,
         enabled = false,
@@ -19,8 +19,8 @@ data:extend(
         always_show_made_in = true,
         results = 	{
             {type="item", name="holmium-166", amount=2},
-            {type = "item", name = "holmium-166", probability = 0.25, amount = 2},
-            {type = "item", name = "se-holmium-powder", probability = 0.5, amount = 1},
+            {type = "item", name = "holmium-166", independent_probability = 0.25, amount = 2},
+            {type = "item", name = "se-holmium-powder", independent_probability = 0.5, amount = 1},
         },
     }
 })

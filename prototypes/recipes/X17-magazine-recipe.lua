@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
             type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
             icon = graphics .. "X17-magazine.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = "advanced-crafting",
+            categories = { "advanced-crafting" },
             crafting_machine_tint = cmt.holmium,
             energy_required = 100,
             enabled = false,
@@ -23,3 +23,4 @@ data:extend(
             },
         }
     })
+

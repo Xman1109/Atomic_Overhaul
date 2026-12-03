@@ -1,4 +1,4 @@
---Totally WIP, if I get permission to use the graphics from Hurricane046, then this will be a thing.
+﻿--Totally WIP, if I get permission to use the graphics from Hurricane046, then this will be a thing.
 
 local boiler_pictures = {
   structure = {
@@ -334,14 +334,14 @@ data:extend({
     {
       connections =
       {
-        { location = { position = { -1.5, -3   }, direction = defines.direction.north }, category = "fusion-reactor-plasma",  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = {  1.5, -3   }, direction = defines.direction.north }, category = "fusion-reactor-plasma",  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = {  3,   -1.5 }, direction = defines.direction.east  }, category = "fusion-reactor-coolant", neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = {  3,    1.5 }, direction = defines.direction.east  }, category = "fusion-reactor-coolant", neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = {  1.5,  3   }, direction = defines.direction.south }, category = "fusion-reactor-plasma",  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = { -1.5,  3   }, direction = defines.direction.south }, category = "fusion-reactor-plasma",  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = { -3,    1.5 }, direction = defines.direction.west  }, category = "fusion-reactor-coolant", neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
-        { location = { position = { -3,   -1.5 }, direction = defines.direction.west  }, category = "fusion-reactor-coolant", neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = { -1.5, -3   }, direction = defines.direction.north }, categories = { "fusion-reactor-plasma" },  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = {  1.5, -3   }, direction = defines.direction.north }, categories = { "fusion-reactor-plasma" },  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = {  3,   -1.5 }, direction = defines.direction.east  }, categories = { "fusion-reactor-coolant" }, neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = {  3,    1.5 }, direction = defines.direction.east  }, categories = { "fusion-reactor-coolant" }, neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = {  1.5,  3   }, direction = defines.direction.south }, categories = { "fusion-reactor-plasma" },  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = { -1.5,  3   }, direction = defines.direction.south }, categories = { "fusion-reactor-plasma" },  neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = { -3,    1.5 }, direction = defines.direction.west  }, categories = { "fusion-reactor-coolant" }, neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
+        { location = { position = { -3,   -1.5 }, direction = defines.direction.west  }, categories = { "fusion-reactor-coolant" }, neighbour_category = {"fusion-reactor-plasma", "fusion-reactor-coolant"} },
       }
     },
 
@@ -412,3 +412,4 @@ data:extend({
     }
   }
 ]]
+

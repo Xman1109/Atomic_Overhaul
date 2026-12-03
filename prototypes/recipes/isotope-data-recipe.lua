@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
             type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
             icon = graphics .. "isotope-data.png",
             icon_size = 128,
             icon_mipmaps = 4,
-            category = "centrifuging",
+            categories = { "centrifuging" },
             crafting_machine_tint = cmt.beryllium,
             energy_required = 60,
             enabled = false,
@@ -22,3 +22,4 @@ data:extend(
             },
         }
     })
+

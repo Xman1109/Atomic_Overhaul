@@ -26,7 +26,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
           }
         }
       },
-      fuel_category = "chemical",
+      fuel_categories = { "chemical" },
       fuel_value = "1.3GJ",
       fuel_acceleration_multiplier = 2.75,
       fuel_top_speed_multiplier = 1.25,

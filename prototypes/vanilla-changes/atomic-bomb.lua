@@ -1,4 +1,4 @@
-local rocket_ingredients
+﻿local rocket_ingredients
 if settings.startup["ao-complexity-level"].value == "simple" then
     modifyPrerequisites("atomic-bomb", "fissile-products-reprocessing", "add")
     if ao_breeder then
@@ -61,7 +61,7 @@ data:extend({ {
         range_modifier = 1.5,
         cooldown_modifier = 10,
         target_type = "position",
-        category = "rocket",
+        categories = { "rocket" },
         action = {
             type = "direct",
             action_delivery = {
@@ -79,3 +79,4 @@ data:extend({ {
     order = "d[rocket-launcher]-c[atomic-bomb]",
     stack_size = 10
 } })
+

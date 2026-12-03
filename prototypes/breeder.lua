@@ -1,4 +1,4 @@
-breed = {}
+﻿breed = {}
 local breeder_graphics = "__Atomic_Overhaul__/graphics/breeder/"
 local se_addon_graphics = "__Atomic_Overhaul__/graphics/se-addon/icons/"
 require("prototypes/breeder_apm")
@@ -44,7 +44,7 @@ function breed.NewEnrichment()
       name = "uranium-low-enriched",
       energy_required = 84,
       enabled = false,
-      category = "centrifuging",
+      categories = { "centrifuging" },
 
       ingredients =
       {
@@ -66,7 +66,7 @@ function breed.NewEnrichment()
       name = "uranium-235",
       energy_required = 280,
       enabled = false,
-      category = "centrifuging",
+      categories = { "centrifuging" },
       localised_name = { "recipe-name.uranium-235-simple" },
       localised_description = { "recipe-description.uranium-235-simple" },
       ingredients =
@@ -193,7 +193,7 @@ function breed.Breeder()
           }
         }
       },
-      fuel_category = "nuclear-breeder",
+      fuel_categories = { "nuclear-breeder" },
       burnt_result = "ao-breeder-depleted-cell",
       fuel_value = "2.5GJ",
       fuel_glow_color = { 100, 247, 207 },
@@ -273,7 +273,7 @@ function breed.Breeder()
       icon = se_addon_graphics .. "beryllium-7-reprocessing-recipe.png", -- taking beryllium fuel cell graphics
       icon_size = 64,
       icon_mipmaps = 4,
-      category = "centrifuging",
+      categories = { "centrifuging" },
       crafting_machine_tint = cmt.beryllium,
       energy_required = 300,
       allow_decomposition = false,
@@ -371,3 +371,4 @@ function breed.Breeder()
 end
 
 return breed
+

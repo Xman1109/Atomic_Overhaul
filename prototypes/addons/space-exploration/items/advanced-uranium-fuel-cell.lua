@@ -16,7 +16,7 @@ data:extend({
         group = "atomic-overhaul",
         order = "a",
         subgroup = "advanced-fuel-cells",
-        fuel_category = "space-nuclear-fuel",
+        fuel_categories = { "space-nuclear-fuel" },
         burnt_result = "advanced-uranium-depleted-cell",
         fuel_glow_color = { 219, 225, 130 },
         fuel_value = math.floor(string.gsub(data.raw["item"]["uranium-fuel-cell"].fuel_value, "GJ", "") * 0.75) .. "GJ",

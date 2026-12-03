@@ -1,4 +1,4 @@
-local list = delivery_list
+﻿local list = delivery_list
 
 local template = {
     type = "recipe",
@@ -7,7 +7,7 @@ local template = {
     energy_required = 10,
     requester_paste_multiplier = 1,
     always_show_made_in = false,
-    category = "delivery-cannon",
+    categories = { "delivery-cannon" },
     hide_from_player_crafting = true,
     hide_from_stats = true,
     allow_decomposition = false,
@@ -51,3 +51,4 @@ for _, item in pairs(list) do
         end
     end
 end
+

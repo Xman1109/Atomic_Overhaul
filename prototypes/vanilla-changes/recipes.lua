@@ -51,7 +51,7 @@ else
         {type = "item", name = "uranium-fuel-rod", amount = 10 },
         {type = "item", name = "empty-fuel-cell", amount = 10 }
     }
-    data.raw["recipe"]["uranium-fuel-cell"].category = "centrifuging"
+    data.raw["recipe"]["uranium-fuel-cell"].categories = { "centrifuging" }
     if not (ao_kovarex == nil) then
         if settings.startup["ao-kovarex-enabled"].value == true then
             data.raw.recipe["kovarex-enrichment-process"].hidden = false

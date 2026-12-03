@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     local wrd = nil
     local thorium = { type = "item", name = "thorium", amount_min = 2, amount_max = 3 }
     if settings.startup["thorium-wrd"].value == true then
@@ -13,7 +13,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
                 icon = graphics .. "thorium-reprocessing-recipe.png",
                 icon_size = 64,
                 icon_mipmaps = 4,
-                category = "centrifuging",
+                categories = { "centrifuging" },
                 crafting_machine_tint = cmt.thorium,
                 energy_required = 50,
                 enabled = false,
@@ -31,3 +31,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             }
         })
 end
+

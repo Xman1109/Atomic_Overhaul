@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     if mods["space-exploration"] and settings.startup["se-addon"].value == true then
         icon = se_addon_graphics .. "thorium-module-3.png"
         icon_size = 128
@@ -13,7 +13,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             icon = icon,
             icon_size = icon_size,
             icon_mipmaps = 4,
-            category = "advanced-crafting",
+            categories = { "advanced-crafting" },
             enabled = false,
             order = "c",
             subgroup = "modules",
@@ -30,3 +30,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
         },
     })
 end
+

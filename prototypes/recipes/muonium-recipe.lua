@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
             type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
             icon = graphics .. "muonium-container.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = "centrifuging",
+            categories = { "centrifuging" },
             crafting_machine_tint = cmt.beryllium,
             energy_required = 30,
             enabled = false,
@@ -21,3 +21,4 @@ data:extend(
             },
         }
     })
+

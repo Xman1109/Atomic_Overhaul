@@ -1,10 +1,10 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend({ {
         type = "recipe",
         name = "uranium-without-research-data",
         energy_required = 60,
         enabled = false,
-        category = "centrifuging",
+        categories = { "centrifuging" },
         ingredients = { {type="item", name="depleted-uranium-fuel-cell", amount=5} },
         icon = graphics .. "uranium-without-research-recipe.png",
         icon_size = 64,
@@ -19,3 +19,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
         allow_decomposition = false
     } })
 end
+

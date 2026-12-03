@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
             type = "ammo",
@@ -33,7 +33,7 @@ data:extend(
             ammo_category = "bullet",
             ammo_type =
             {
-                category = "bullet",
+                categories = { "bullet" },
                 action =
                 {
                     type = "direct",
@@ -66,3 +66,4 @@ data:extend(
             stack_size = 10
         }
     })
+

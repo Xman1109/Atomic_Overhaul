@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend({
         {
             type = "recipe",
@@ -8,7 +8,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             icon_mipmaps = 4,
             subgroup = "fuel-rods",
             order = "c",
-            category = "centrifuging",
+            categories = { "centrifuging" },
             enabled = false,
             energy_required = 30,
             ingredients = {
@@ -21,3 +21,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
         }
     })
 end
+

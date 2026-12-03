@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend(
         {
             {
@@ -7,7 +7,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
                 icon = graphics .. "non-moderated-fuel-cell.png",
                 icon_size = 64,
                 icon_mipmaps = 4,
-                category = "centrifuging",
+                categories = { "centrifuging" },
                 energy_required = 25,
                 enabled = false,
                 order = "a",
@@ -25,3 +25,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             }
         })
 end
+

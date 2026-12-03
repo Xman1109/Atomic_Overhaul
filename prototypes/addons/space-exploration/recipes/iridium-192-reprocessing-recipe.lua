@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
 {
     {
         type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
         icon = se_addon_graphics .. "iridium-192-reprocessing-recipe.png",
         icon_size = 64,
         icon_mipmaps = 4,
-        category = "space-radiation",
+        categories = { "space-radiation" },
         crafting_machine_tint = cmt.iridium,
         energy_required = 50,
         enabled = false,

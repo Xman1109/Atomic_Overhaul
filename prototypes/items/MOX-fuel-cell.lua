@@ -38,7 +38,7 @@ data:extend({
 		group = "atomic-overhaul",
 		order = "d",
 		subgroup = "fuel-cells",
-		fuel_category = "nuclear",
+		fuel_categories = { "nuclear" },
 		burnt_result = "MOX-depleted-cell",
 		fuel_glow_color = { 118, 150, 57 },
 		fuel_value = fuel_value,

@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     if settings.startup["old-graphite-fuel"].value == true then
         data:extend(
             {
@@ -8,7 +8,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
                     icon = graphics .. "graphite-fuel-cell.png",
                     icon_size = 64,
                     icon_mipmaps = 4,
-                    category = "centrifuging",
+                    categories = { "centrifuging" },
                     crafting_machine_tint = cmt.graphite,
                     energy_required = 50,
                     enabled = false,
@@ -27,3 +27,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             })
     end
 end
+

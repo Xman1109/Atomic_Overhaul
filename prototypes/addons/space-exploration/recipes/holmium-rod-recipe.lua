@@ -1,4 +1,4 @@
-data:extend({
+﻿data:extend({
     {
         type = "recipe",
         name = "holmium-rod-recipe",
@@ -7,7 +7,7 @@ data:extend({
         icon_mipmaps = 4,
         subgroup = "fuel-rods",
         order = "f",
-        category = "centrifuging",
+        categories = { "centrifuging" },
         enabled = false,
         energy_required = 30,
         ingredients = {

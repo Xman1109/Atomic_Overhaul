@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
 data:extend({ {
     type = "recipe",
     name = "heat-furnace-recipe",
@@ -11,7 +11,7 @@ data:extend({ {
         {type="item", name="steel-plate", amount=10} },
     results = {{ type = "item", name = "heat-furnace", amount = 1 }},
     energy_required = 30,
-    category = "advanced-crafting",
+    categories = { "advanced-crafting" },
     order = "c-b[heat-furnace]",
     enabled = false
 } })

@@ -34,7 +34,7 @@ else
     }, {
         type = "item",
         name = "kr-tritium",
-        probability = 0.20,
+        independent_probability = 0.20,
         amount = 1
     }, {
         type = "item",
@@ -94,7 +94,7 @@ else
     }, {
         type = "item",
         name = "kr-tritium",
-        probability = 0.15,
+        independent_probability = 0.15,
         amount = 1
     }, {
         type = "item",

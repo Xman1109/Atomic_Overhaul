@@ -1,11 +1,11 @@
-data:extend({
+﻿data:extend({
         {
             type = "recipe",
             name = "thorium-module-8",
             icon = se_addon_graphics .. "thorium-module-8.png",
             icon_size = 128,
             icon_mipmaps = 4,
-            category = "advanced-crafting",
+            categories = { "advanced-crafting" },
             enabled = false,
             order = "h",
             group = "production",
@@ -22,4 +22,5 @@ data:extend({
             }
         },
 })
+
 

@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
     {
         {
             type = "recipe",
@@ -6,7 +6,7 @@ data:extend(
             icon = graphics .. "fusion-reactor-icon.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = "crafting",
+            categories = { "crafting" },
             energy_required = 360,
             enabled = false,
             order = "z",
@@ -24,3 +24,4 @@ data:extend(
             },
         }
     })
+

@@ -1,11 +1,11 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend({ {
         type = "recipe",
         name = "heat-fluid-tank-recipe",
         icon = graphics .. "heat-fluid-tank.png",
         icon_size = 64,
         icon_mipmaps = 4,
-        category = "crafting",
+        categories = { "crafting" },
         group = "logistics",
         subgroup = "storage",
         order = "b-b",
@@ -22,3 +22,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
         }
     } })
 end
+

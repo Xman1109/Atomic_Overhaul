@@ -1,11 +1,11 @@
-data:extend(
+﻿data:extend(
     {
         {
         type = "recipe",
         name = "beryllium-fuel-cell-recipe",
         icon = se_addon_graphics .. "beryllium-fuel-cell.png",
         icon_size = 64, icon_mipmaps = 4,
-        category = "space-radiation",
+        categories = { "space-radiation" },
         crafting_machine_tint = cmt.beryllium,
         energy_required = 50,
         enabled = false,

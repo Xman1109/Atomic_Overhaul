@@ -1,4 +1,4 @@
-local m_ingredients
+﻿local m_ingredients
 local m_results
 local m_time
 local m_category
@@ -35,7 +35,7 @@ data:extend(
             icon = graphics .. "MOX-fuel-cell.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = m_category,
+            categories = { m_category },
             crafting_machine_tint = cmt.MOX,
             energy_required = m_time,
             enabled = false,
@@ -46,3 +46,4 @@ data:extend(
             results = m_results,
         }
     })
+

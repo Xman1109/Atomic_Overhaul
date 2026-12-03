@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
 {
     {
         type = "recipe",
@@ -19,7 +19,7 @@ data:extend(
                 scale = 0.5,
             }
         },
-        category = "space-radiation",
+        categories = { "space-radiation" },
         energy_required = 60,
         enabled = false,
         order = "b",

@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     if settings.startup["old-graphite-fuel"].value == true then
         data:extend(
             {
@@ -8,7 +8,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
                     icon = graphics .. "graphite.png",
                     icon_size = 64,
                     icon_mipmaps = 4,
-                    category = "advanced-crafting",
+                    categories = { "advanced-crafting" },
                     energy_required = 20,
                     enabled = false,
                     order = "a",
@@ -26,3 +26,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             })
     end
 end
+

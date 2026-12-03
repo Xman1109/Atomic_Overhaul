@@ -1,4 +1,4 @@
-data.raw["recipe"]["nuclear-fuel"].icon = base_graphics .. "nuclear-fuel.png"
+﻿data.raw["recipe"]["nuclear-fuel"].icon = base_graphics .. "nuclear-fuel.png"
 data.raw["recipe"]["nuclear-fuel"].icon_size = 64
 data.raw["recipe"]["nuclear-fuel"].icon_mipmaps = 4
 modifyResults("nuclear-fuel-reprocessing", { {
@@ -64,7 +64,7 @@ data:extend({ {
         range_modifier = 1.5,
         cooldown_modifier = 10,
         target_type = "position",
-        category = "rocket",
+        categories = { "rocket" },
         action = {
             type = "direct",
             action_delivery = {
@@ -82,3 +82,4 @@ data:extend({ {
     order = "d[rocket-launcher]-c[atomic-bomb]",
     stack_size = 10
 } })
+

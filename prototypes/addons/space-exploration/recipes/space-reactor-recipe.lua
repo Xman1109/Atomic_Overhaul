@@ -1,11 +1,11 @@
-data:extend(
+﻿data:extend(
     {
         {
         type = "recipe",
         name = "space-reactor-recipe",
         icon = se_addon_graphics .. "space-reactor.png",
         icon_size = 64, icon_mipmaps = 4,
-        category = "space-manufacturing",
+        categories = { "space-manufacturing" },
         energy_required = 150,
         enabled = false,
         order = "f[nuclear-energy]-a[reactor]-b[space-reactor]",

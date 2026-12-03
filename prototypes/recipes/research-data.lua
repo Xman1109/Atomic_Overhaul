@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value == "full" then
+﻿if settings.startup["ao-complexity-level"].value == "full" then
     data:extend(
         {
             {
@@ -7,7 +7,7 @@ if settings.startup["ao-complexity-level"].value == "full" then
                 icon = graphics .. "research-data.png",
                 icon_size = 64,
                 icon_mipmaps = 4,
-                category = "centrifuging",
+                categories = { "centrifuging" },
                 crafting_machine_tint = cmt.thorium,
                 energy_required = 30,
                 enabled = false,
@@ -27,3 +27,4 @@ if settings.startup["ao-complexity-level"].value == "full" then
             }
         })
 end
+

@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value == "simple" then
+﻿if settings.startup["ao-complexity-level"].value == "simple" then
     data:extend({
         {
             type = "recipe",
@@ -6,7 +6,7 @@ if settings.startup["ao-complexity-level"].value == "simple" then
             icon = graphics .. "waste-solution-reprocessing.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = "chemistry",
+            categories = { "chemistry" },
             enabled = false,
             energy_required = 70,
             subgroup = "waste-reprocessing",
@@ -29,7 +29,7 @@ else
             icon = graphics .. "waste-solution-reprocessing.png",
             icon_size = 64,
             icon_mipmaps = 4,
-            category = "chemistry",
+            categories = { "chemistry" },
             enabled = false,
             energy_required = 10,
             subgroup = "waste-reprocessing",
@@ -38,11 +38,12 @@ else
                 { type = "fluid", name = "waste-solution", amount = 50 }
             },
             results = {
-                { type = "item", name = "uranium-238", amount = 5, probability = 0.25 },
-                { type = "item", name = "plutonium",   amount = 3, probability = 0.25 },
-                { type = "item", name = "MOX",         amount = 2, probability = 0.25 },
-                { type = "item", name = "thorium",     amount = 1, probability = 0.1 },
+                { type = "item", name = "uranium-238", amount = 5, independent_probability = 0.25 },
+                { type = "item", name = "plutonium",   amount = 3, independent_probability = 0.25 },
+                { type = "item", name = "MOX",         amount = 2, independent_probability = 0.25 },
+                { type = "item", name = "thorium",     amount = 1, independent_probability = 0.1 },
             }
         }
     })
 end
+

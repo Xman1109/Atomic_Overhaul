@@ -1,4 +1,4 @@
-data:extend(
+﻿data:extend(
 {
       {
         type = "module",
@@ -7,7 +7,7 @@ data:extend(
         icon_size = 128,
         icon_mipmaps = 4,
         subgroup = "module",
-        category = "thorium-module-9",
+        categories = { "thorium-module-9" },
         tier = 9,
         order = "d[thorium-module-8]-d[thorium-module-9]",
         stack_size = 50,

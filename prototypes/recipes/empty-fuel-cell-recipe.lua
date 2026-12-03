@@ -1,4 +1,4 @@
-if settings.startup["ao-complexity-level"].value ~= "simple" then
+﻿if settings.startup["ao-complexity-level"].value ~= "simple" then
     data:extend(
         {
             {
@@ -7,7 +7,7 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
                 icon = graphics .. "empty-fuel-cell.png",
                 icon_size = 64,
                 icon_mipmaps = 4,
-                category = "crafting",
+                categories = { "crafting" },
                 energy_required = 20,
                 enabled = false,
                 order = "z",
@@ -24,3 +24,4 @@ if settings.startup["ao-complexity-level"].value ~= "simple" then
             }
         })
 end
+

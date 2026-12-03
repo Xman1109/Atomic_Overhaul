@@ -24,7 +24,7 @@ data:extend({
                 }
             }
         },
-		fuel_category = "cold-fusion",
+		fuel_categories = { "cold-fusion" },
 		fuel_glow_color = { 0, 0, 200, 1 },
 		fuel_value = "20GJ",
         group = "atomic-overhaul",

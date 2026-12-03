@@ -1,4 +1,4 @@
-local sounds = require ("__base__.prototypes.entity.sounds")
+﻿local sounds = require ("__base__.prototypes.entity.sounds")
 data:extend({
     {
         type = "capsule",
@@ -19,7 +19,7 @@ data:extend({
                 range = 25,
                 ammo_type =
                 {
-                    category = "capsule",
+                    categories = { "capsule" },
                     target_type = "position",
                     action =
                     {
@@ -56,3 +56,4 @@ data:extend({
         stack_size = 1
     },
 })
+
